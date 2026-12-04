@@ -14,7 +14,7 @@ UpRanko is an end-to-end local reputation and smart review management platform c
 
 Built with **Node.js**, **Express**, **Firebase Realtime Database**, **QRCode**, **FormSubmit** browser-relay alerts, and **Vercel** serverless functions (`@vercel/node`).
 
-> **Quick Jump:** [✨ Key Highlights](#-key-highlights) · [📸 Demo Showcase](#-demo-showcase) · [🧭 How Smart Filtering Works](#-how-smart-filtering-works) · [🔧 Admin Features](#-admin-portal-features) · [🔌 API Reference](#-api-reference) · [🚀 Quick Start](#-quick-start)
+> **Quick Jump:** [✨ Key Highlights](#-key-highlights) · [📸 Demo Showcase](#-demo-showcase) · [🧭 How Smart Filtering Works](#-how-smart-filtering-works) · [🔧 Admin Features](#-admin-portal-features) · [🔌 API Reference](#-api-reference) · [🚀 Quick Start](#-quick-start) · [🧠 Knowledge Graph](docs/graph/README.md)
 
 ---
 
@@ -230,6 +230,7 @@ Set `BASE_URL` in your Vercel project environment variables to your production d
 ```text
 upranko/
 ├── docs/
+│   ├── graph/                 ← Repo Knowledge Graph (JSON, Neo4j Cypher, Mermaid & verifier)
 │   └── images/                ← Demo hardware, UI, QR manager & workflow screenshots
 ├── public/
 │   └── index.html             ← Complete SPA frontend (Admin Portal + Customer Review Page)

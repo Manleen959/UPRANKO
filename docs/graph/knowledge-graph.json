@@ -1,0 +1,1158 @@
+{
+  "schema": {
+    "version": "1.0.0",
+    "purpose": "Codebase, architecture, config, asset, and contradiction knowledge graph for Upranko.",
+    "corroboration_min_sources": 2,
+    "entity_types": [
+      "Application",
+      "Module",
+      "Route",
+      "Function",
+      "Component",
+      "Service",
+      "Config",
+      "DataStore",
+      "ExternalIntegration",
+      "Asset"
+    ],
+    "relationship_types": [
+      "CONTAINS",
+      "EXPOSES",
+      "CALLS",
+      "READS_FROM",
+      "WRITES_TO",
+      "RENDERS",
+      "CONFIGURES",
+      "DEPENDS_ON",
+      "HOSTED_ON",
+      "LINKS_TO",
+      "ROUTES_TO",
+      "VALIDATES",
+      "PROVIDES",
+      "INTEGRATES_WITH"
+    ]
+  },
+  "sources": [
+    {
+      "raw_path": "server.js",
+      "title": "Express Backend & Firebase RTDB Server",
+      "type": "code",
+      "date": "2026-07-07",
+      "sha256": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712"
+    },
+    {
+      "raw_path": "public/index.html",
+      "title": "SPA Frontend (Admin Portal & Customer Review UI)",
+      "type": "code",
+      "date": "2026-08-08",
+      "sha256": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26"
+    },
+    {
+      "raw_path": "package.json",
+      "title": "NPM Package Manifest",
+      "type": "config",
+      "date": "2026-06-11",
+      "sha256": "7c97d4fda4271f065c67a14b40724a0d466f10be0e5eb33d3511b6b429807988"
+    },
+    {
+      "raw_path": "package-lock.json",
+      "title": "NPM Dependency Lockfile",
+      "type": "config",
+      "date": "2026-06-11",
+      "sha256": "ca02f79a484d8774b7aee9ddee775529280e84689f4e8bce8ade0820e6ea9bf1"
+    },
+    {
+      "raw_path": "vercel.json",
+      "title": "Vercel Serverless Deployment Configuration",
+      "type": "config",
+      "date": "2026-07-07",
+      "sha256": "497de0095b4d8f841b94c90cd783e5df976f8d40140eb5bc90e585723d83df3c"
+    },
+    {
+      "raw_path": ".firebaserc",
+      "title": "Firebase Project Alias Configuration",
+      "type": "config",
+      "date": "2026-06-11",
+      "sha256": "eea33f9b626ca29a76cd2795de0927dcbf30948a8b6109d943aadc02ba765a20"
+    },
+    {
+      "raw_path": "firebase.json",
+      "title": "Firebase Services Configuration",
+      "type": "config",
+      "date": "2026-06-11",
+      "sha256": "d1b64cefb6de01dc6666424d613e9c1700d3e48963556c002f9b9edcfdd81a5f"
+    },
+    {
+      "raw_path": "database.rules.json",
+      "title": "Firebase Realtime Database Security Rules",
+      "type": "config",
+      "date": "2026-06-11",
+      "sha256": "5d80d2d3412490b6de0ae0750e8633e9d536463fd980098304fdbb29c5690773"
+    },
+    {
+      "raw_path": "firestore.rules",
+      "title": "Cloud Firestore Security Rules",
+      "type": "config",
+      "date": "2026-06-11",
+      "sha256": "0d66cc02fee3509da6db93c39f8ce3d4a474878d04d11dbd6568ee6dbe777d79"
+    },
+    {
+      "raw_path": "firestore.indexes.json",
+      "title": "Cloud Firestore Indexes Configuration",
+      "type": "config",
+      "date": "2026-06-11",
+      "sha256": "676db9c95557a66ff7de95269618a3795585829afb661bd16cfd0336186a856f"
+    },
+    {
+      "raw_path": ".env.example",
+      "title": "Environment Variable Template",
+      "type": "config",
+      "date": "2026-06-11",
+      "sha256": "e55c55d2c6b3640414d645ed8f9e7e34057baab4f5973fe10e3208b26828dc27"
+    },
+    {
+      "raw_path": ".gitignore",
+      "title": "Git Ignore Rules",
+      "type": "config",
+      "date": "2026-07-07",
+      "sha256": "4a375390889f258733dcc033371c83d53e1db98b3c48beec42ec737f5b02cc9c"
+    },
+    {
+      "raw_path": "data/db.json",
+      "title": "Legacy Local JSON Snapshot",
+      "type": "data",
+      "date": "2026-06-11",
+      "sha256": "33937dbab8e2c8225c4e3b8cc2c35a93545ed9fa1f2a3e9dd8349696b6125a73"
+    },
+    {
+      "raw_path": "test_fb.js",
+      "title": "Standalone Firestore Write Test Script",
+      "type": "code",
+      "date": "2026-06-11",
+      "sha256": "a0dd987ffd026dc15a92382d54a8dcbe375f5aef9b72e214e58f8b731df7e0d3"
+    },
+    {
+      "raw_path": "README.md",
+      "title": "Repository Documentation & Interactive Showcase",
+      "type": "doc",
+      "date": "2026-12-04",
+      "sha256": "08aad51fdb1daca26168676d9ea63f37793e9bb6eb9af554675d65303848aa56"
+    },
+    {
+      "raw_path": "docs/images/nfc-card.jpg",
+      "title": "Demo Photo: UpRanko NFC Card",
+      "type": "asset",
+      "date": "2026-12-04",
+      "sha256": "d4ccc93c95ea18a70a7d1978aff88559196860541a4fcfa4d362a24e0188f6a3"
+    },
+    {
+      "raw_path": "docs/images/qr-stand.jpg",
+      "title": "Demo Photo: UpRanko Google QR Standee",
+      "type": "asset",
+      "date": "2026-12-04",
+      "sha256": "cb24aba244032b2242cb54e0e3307a25761bca7cec2ec1ea475ba8e72af78694"
+    },
+    {
+      "raw_path": "docs/images/review-rating.jpg",
+      "title": "Demo Photo: Smart Star Rating Screen",
+      "type": "asset",
+      "date": "2026-12-04",
+      "sha256": "53abb50f9e9932e89c229ba5f7b6b2b04de026bd9731ccc6d6e69326f164ddb5"
+    },
+    {
+      "raw_path": "docs/images/review-submitted.jpg",
+      "title": "Demo Photo: Private Feedback Submitted Screen",
+      "type": "asset",
+      "date": "2026-12-04",
+      "sha256": "c1f747d36cba177118a839d166db24962d938dfa0f2c1a05aa1789538a6a5102"
+    },
+    {
+      "raw_path": "docs/images/qr-manager.jpg",
+      "title": "Demo Photo: UpRanko QR Manager Dashboard",
+      "type": "asset",
+      "date": "2026-12-04",
+      "sha256": "53b63909138d796e29dfdf0a60fc460c1a3a7ad4cfaff52a8ef4a3672b055023"
+    },
+    {
+      "raw_path": "docs/images/whatsapp-ai-workflow.jpg",
+      "title": "Demo Photo: n8n WhatsApp AI Sales Workflow",
+      "type": "asset",
+      "date": "2026-12-04",
+      "sha256": "3187283c51f7553bfaef33a71651ea279985a0fc3196317aba1c4c532754f676"
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "UprankoApp",
+      "name": "Upranko Smart Review System",
+      "type": "Application",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 4,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Node.js + Express smart review filtering web app with SPA frontend and Firebase RTDB backend.",
+      "derived_from": ["package.json", "server.js", "public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "ExpressServer",
+      "name": "server.js Express API",
+      "type": "Module",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 4,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Express server exposing client/report/QR APIs, Firebase RTDB helpers, and static SPA hosting.",
+      "derived_from": ["server.js", "package.json", "vercel.json", "README.md"]
+    },
+    {
+      "entity_id": "FrontendSPA",
+      "name": "public/index.html SPA",
+      "type": "Module",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Single-file HTML/CSS/JS application containing both Admin Portal (#page-admin) and Review Page (#page-review).",
+      "derived_from": ["public/index.html", "server.js", "README.md"]
+    },
+    {
+      "entity_id": "AdminPortalUI",
+      "name": "Admin Portal (#page-admin)",
+      "type": "Module",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Clients directory, Private Reports filter view, Add Client form, and QR download modal.",
+      "derived_from": ["public/index.html", "server.js", "README.md"]
+    },
+    {
+      "entity_id": "ReviewFilterUI",
+      "name": "Customer Review Page (#page-review)",
+      "type": "Module",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 5,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Customer-facing star rating view at /review/:id routing 4-5 stars to Google and 1-3 stars to private feedback.",
+      "derived_from": [
+        "public/index.html",
+        "server.js",
+        "README.md",
+        "docs/images/review-rating.jpg",
+        "docs/images/review-submitted.jpg"
+      ]
+    },
+    {
+      "entity_id": "ApiGetClients",
+      "name": "GET /api/clients",
+      "type": "Route",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Returns all client records from Firebase RTDB.",
+      "derived_from": ["server.js", "public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "ApiGetClientById",
+      "name": "GET /api/client/:id",
+      "type": "Route",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Returns a single client record including ownerEmail for frontend FormSubmit dispatch.",
+      "derived_from": ["server.js", "public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "ApiCreateClient",
+      "name": "POST /api/clients",
+      "type": "Route",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Validates name/googleUrl/ownerEmail, generates UUID, and appends client to Firebase RTDB.",
+      "derived_from": ["server.js", "public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "ApiUpdateClient",
+      "name": "PUT /api/clients/:id",
+      "type": "Route",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 2,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Updates fields of an existing client in Firebase RTDB.",
+      "derived_from": ["server.js", "README.md"]
+    },
+    {
+      "entity_id": "ApiDeleteClient",
+      "name": "DELETE /api/clients/:id",
+      "type": "Route",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Removes a client by ID from Firebase RTDB.",
+      "derived_from": ["server.js", "public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "ApiSubmitFeedback",
+      "name": "POST /api/feedback",
+      "type": "Route",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Accepts ratings 1-3, persists private report to Firebase RTDB, and returns reportId.",
+      "derived_from": ["server.js", "public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "ApiGetReports",
+      "name": "GET /api/reports",
+      "type": "Route",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Returns all private reports sorted newest-first, optionally filtered by clientId.",
+      "derived_from": ["server.js", "public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "ApiGetStats",
+      "name": "GET /api/stats/:clientId",
+      "type": "Route",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 2,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Computes total report count, average rating, and per-star distribution for a client.",
+      "derived_from": ["server.js", "README.md"]
+    },
+    {
+      "entity_id": "ApiGetQR",
+      "name": "GET /api/qr/:clientId",
+      "type": "Route",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Generates a 300x300 base64 PNG QR code pointing to BASE_URL/review/:clientId.",
+      "derived_from": ["server.js", "public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "RouteReviewSPA",
+      "name": "GET /review/:id",
+      "type": "Route",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Serves public/index.html for customer review links.",
+      "derived_from": ["server.js", "public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "RouteCatchAllSPA",
+      "name": "GET /{*path}",
+      "type": "Route",
+      "confidence": 0.95,
+      "contested": false,
+      "needs_review": true,
+      "source_count": 1,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Express v5 catch-all route serving public/index.html.",
+      "derived_from": ["server.js"]
+    },
+    {
+      "entity_id": "RouterRouteFn",
+      "name": "route()",
+      "type": "Function",
+      "confidence": 0.95,
+      "contested": false,
+      "needs_review": true,
+      "source_count": 1,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Client-side path router switching between #page-review (/review/:id) and #page-admin.",
+      "derived_from": ["public/index.html"]
+    },
+    {
+      "entity_id": "ClickStarFn",
+      "name": "clickStar(n)",
+      "type": "Function",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 2,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Core rating gate: n >= 4 routes to goToGoogleRedirect(n), else goToBlockScreen(n).",
+      "derived_from": ["public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "GoToGoogleRedirect",
+      "name": "goToGoogleRedirect(n)",
+      "type": "Function",
+      "confidence": 1.0,
+      "contested": true,
+      "needs_review": false,
+      "source_count": 2,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Hides #rv-countdown and redirects immediately via window.location.href = reviewClient.googleUrl.",
+      "derived_from": ["public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "RedirectCountdownUI",
+      "name": "#rv-countdown DOM element",
+      "type": "Component",
+      "confidence": 0.9,
+      "contested": true,
+      "needs_review": true,
+      "source_count": 1,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Legacy 3-second countdown element still present in #rs-redirect markup despite immediate redirect.",
+      "derived_from": ["public/index.html"]
+    },
+    {
+      "entity_id": "SubmitFeedbackFn",
+      "name": "submitFeedback()",
+      "type": "Function",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 2,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Posts private feedback to /api/feedback and dispatches browser FormSubmit alert to ownerEmail.",
+      "derived_from": ["public/index.html", "README.md"]
+    },
+    {
+      "entity_id": "SubmitAddClientFn",
+      "name": "submitAddClient()",
+      "type": "Function",
+      "confidence": 0.95,
+      "contested": false,
+      "needs_review": true,
+      "source_count": 1,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Creates client via POST /api/clients and sends FormSubmit welcome email with review link.",
+      "derived_from": ["public/index.html"]
+    },
+    {
+      "entity_id": "FirebaseRTDB",
+      "name": "Firebase RTDB (upranko-db-test123)",
+      "type": "DataStore",
+      "confidence": 1.0,
+      "contested": true,
+      "needs_review": false,
+      "source_count": 5,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Active Realtime Database storing clients and reports at upranko-db-test123-default-rtdb.firebaseio.com.",
+      "derived_from": ["server.js", ".firebaserc", "firebase.json", "database.rules.json", "README.md"]
+    },
+    {
+      "entity_id": "FirebaseRTDBRules",
+      "name": "database.rules.json",
+      "type": "Config",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 2,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Permissive RTDB rules setting global .read: true and .write: true.",
+      "derived_from": ["database.rules.json", "firebase.json"]
+    },
+    {
+      "entity_id": "FirestoreConfig",
+      "name": "Firestore Rules & Indexes",
+      "type": "Config",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Firestore configuration with open rules expired on 2026-07-11 and empty indexes array.",
+      "derived_from": ["firebase.json", "firestore.rules", "firestore.indexes.json"]
+    },
+    {
+      "entity_id": "TestFirestore",
+      "name": "test_fb.js Firestore (bustrack-d929f)",
+      "type": "DataStore",
+      "confidence": 0.95,
+      "contested": true,
+      "needs_review": true,
+      "source_count": 1,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Standalone test script writing to Firestore collection upranko_test in project bustrack-d929f.",
+      "derived_from": ["test_fb.js"]
+    },
+    {
+      "entity_id": "LocalJsonDB",
+      "name": "data/db.json Snapshot",
+      "type": "DataStore",
+      "confidence": 0.95,
+      "contested": true,
+      "needs_review": false,
+      "source_count": 2,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Legacy local JSON data snapshot containing sample clients/reports; unused by current server.js.",
+      "derived_from": ["data/db.json", "README.md"]
+    },
+    {
+      "entity_id": "FormSubmitRelay",
+      "name": "FormSubmit AJAX Email Relay",
+      "type": "ExternalIntegration",
+      "confidence": 1.0,
+      "contested": true,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Client-side HTTPS POST to formsubmit.co/ajax/{ownerEmail} bypassing Vercel datacenter SMTP blocks.",
+      "derived_from": ["public/index.html", "server.js", "README.md"]
+    },
+    {
+      "entity_id": "NodemailerSMTP",
+      "name": "Nodemailer SMTP / HTML Templates",
+      "type": "Service",
+      "confidence": 1.0,
+      "contested": true,
+      "needs_review": false,
+      "source_count": 5,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Defined createTransporter/buildEmailHTML/buildWelcomeEmailHTML and .env SMTP config, currently uninvoked.",
+      "derived_from": ["server.js", ".env.example", "package.json", "package-lock.json", "README.md"]
+    },
+    {
+      "entity_id": "QRCodeLib",
+      "name": "qrcode PNG Generator",
+      "type": "Service",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 4,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Generates DataURL PNG QR codes for client review links.",
+      "derived_from": ["server.js", "package.json", "package-lock.json", "README.md"]
+    },
+    {
+      "entity_id": "GoogleMapsReviewTarget",
+      "name": "Google Maps Review URL",
+      "type": "ExternalIntegration",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 4,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Destination writereview/maps URL opened when a customer selects 4 or 5 stars.",
+      "derived_from": ["public/index.html", "server.js", "data/db.json", "README.md"]
+    },
+    {
+      "entity_id": "VercelServerless",
+      "name": "Vercel Deployment (@vercel/node)",
+      "type": "Config",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 5,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Routes /(.*) to server.js using @vercel/node and serverless-http dependency.",
+      "derived_from": ["vercel.json", "server.js", "package.json", ".gitignore", "README.md"]
+    },
+    {
+      "entity_id": "NfcHardwareTouchpoint",
+      "name": "Physical NFC Card & QR Standee",
+      "type": "Asset",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 3,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Branded NFC review cards and countertop Google QR standees linking to /review/:id.",
+      "derived_from": ["docs/images/nfc-card.jpg", "docs/images/qr-stand.jpg", "README.md"]
+    },
+    {
+      "entity_id": "QrManagerEcosystem",
+      "name": "upRanko QR Manager Dashboard",
+      "type": "ExternalIntegration",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 2,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Companion dynamic QR batch generation and CSV assignment dashboard.",
+      "derived_from": ["docs/images/qr-manager.jpg", "README.md"]
+    },
+    {
+      "entity_id": "WhatsappAiWorkflow",
+      "name": "n8n WhatsApp AI Workflow",
+      "type": "ExternalIntegration",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 2,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Companion n8n + Google Gemini WhatsApp chatbot for UpRanko sales, bulk orders, and support.",
+      "derived_from": ["docs/images/whatsapp-ai-workflow.jpg", "README.md"]
+    },
+    {
+      "entity_id": "DemoClientSeed",
+      "name": "Seeded Demo Clients (demo-001, demo-002)",
+      "type": "DataStore",
+      "confidence": 1.0,
+      "contested": false,
+      "needs_review": false,
+      "source_count": 4,
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "summary": "Auto-seeded demo businesses (The Coffee House and Sharma Auto Works) created by init() when RTDB is empty.",
+      "derived_from": ["server.js", "data/db.json", "docs/images/review-rating.jpg", "README.md"]
+    }
+  ],
+  "relationships": [
+    {
+      "from": "UprankoApp",
+      "to": "LocalJsonDB",
+      "type": "CONTAINS",
+      "confidence": 1.0,
+      "source_sha": "08aad51fdb1daca26168676d9ea63f37793e9bb6eb9af554675d65303848aa56",
+      "claim": "Repository contains data/db.json as a legacy sample local JSON snapshot"
+    },
+    {
+      "from": "UprankoApp",
+      "to": "ExpressServer",
+      "type": "CONTAINS",
+      "confidence": 1.0,
+      "source_sha": "7c97d4fda4271f065c67a14b40724a0d466f10be0e5eb33d3511b6b429807988",
+      "claim": "package.json sets main entry point to server.js"
+    },
+    {
+      "from": "UprankoApp",
+      "to": "FrontendSPA",
+      "type": "CONTAINS",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "server.js serves static SPA assets from public/index.html"
+    },
+    {
+      "from": "UprankoApp",
+      "to": "VercelServerless",
+      "type": "HOSTED_ON",
+      "confidence": 1.0,
+      "source_sha": "497de0095b4d8f841b94c90cd783e5df976f8d40140eb5bc90e585723d83df3c",
+      "claim": "vercel.json routes all incoming HTTP requests to server.js via @vercel/node"
+    },
+    {
+      "from": "FrontendSPA",
+      "to": "AdminPortalUI",
+      "type": "CONTAINS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "public/index.html defines #page-admin container"
+    },
+    {
+      "from": "FrontendSPA",
+      "to": "ReviewFilterUI",
+      "type": "CONTAINS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "public/index.html defines #page-review container"
+    },
+    {
+      "from": "FrontendSPA",
+      "to": "RouterRouteFn",
+      "type": "CONTAINS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "public/index.html invokes route() at startup"
+    },
+    {
+      "from": "RouterRouteFn",
+      "to": "ReviewFilterUI",
+      "type": "RENDERS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "route() activates #page-review when pathname matches ^/review/([^/]+)"
+    },
+    {
+      "from": "RouterRouteFn",
+      "to": "AdminPortalUI",
+      "type": "RENDERS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "route() activates #page-admin for all non-review paths"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "ApiGetClients",
+      "type": "EXPOSES",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "app.get('/api/clients')"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "ApiGetClientById",
+      "type": "EXPOSES",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "app.get('/api/client/:id')"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "ApiCreateClient",
+      "type": "EXPOSES",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "app.post('/api/clients')"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "ApiUpdateClient",
+      "type": "EXPOSES",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "app.put('/api/clients/:id')"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "ApiDeleteClient",
+      "type": "EXPOSES",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "app.delete('/api/clients/:id')"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "ApiSubmitFeedback",
+      "type": "EXPOSES",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "app.post('/api/feedback')"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "ApiGetReports",
+      "type": "EXPOSES",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "app.get('/api/reports')"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "ApiGetStats",
+      "type": "EXPOSES",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "app.get('/api/stats/:clientId')"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "ApiGetQR",
+      "type": "EXPOSES",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "app.get('/api/qr/:clientId')"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "RouteReviewSPA",
+      "type": "EXPOSES",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "app.get('/review/:id')"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "RouteCatchAllSPA",
+      "type": "EXPOSES",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "app.get('/{*path}')"
+    },
+    {
+      "from": "AdminPortalUI",
+      "to": "ApiGetClients",
+      "type": "CALLS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "loadClients() fetches /api/clients"
+    },
+    {
+      "from": "AdminPortalUI",
+      "to": "ApiGetReports",
+      "type": "CALLS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "loadClients() and loadReports() fetch /api/reports"
+    },
+    {
+      "from": "AdminPortalUI",
+      "to": "ApiDeleteClient",
+      "type": "CALLS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "deleteClient() sends DELETE /api/clients/:id"
+    },
+    {
+      "from": "AdminPortalUI",
+      "to": "ApiGetQR",
+      "type": "CALLS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "showQR() fetches /api/qr/:id"
+    },
+    {
+      "from": "AdminPortalUI",
+      "to": "SubmitAddClientFn",
+      "type": "CONTAINS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "Add Client button calls submitAddClient()"
+    },
+    {
+      "from": "SubmitAddClientFn",
+      "to": "ApiCreateClient",
+      "type": "CALLS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "submitAddClient() posts to /api/clients"
+    },
+    {
+      "from": "SubmitAddClientFn",
+      "to": "FormSubmitRelay",
+      "type": "CALLS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "submitAddClient() sends welcome email via formsubmit.co/ajax/{ownerEmail}"
+    },
+    {
+      "from": "ReviewFilterUI",
+      "to": "ApiGetClientById",
+      "type": "CALLS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "initReviewPage() fetches /api/client/:id"
+    },
+    {
+      "from": "ReviewFilterUI",
+      "to": "ClickStarFn",
+      "type": "CONTAINS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "Star buttons trigger clickStar(n)"
+    },
+    {
+      "from": "ReviewFilterUI",
+      "to": "SubmitFeedbackFn",
+      "type": "CONTAINS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "Post button in #rs-block calls submitFeedback()"
+    },
+    {
+      "from": "ReviewFilterUI",
+      "to": "RedirectCountdownUI",
+      "type": "CONTAINS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "#rs-redirect includes #rv-countdown markup"
+    },
+    {
+      "from": "ClickStarFn",
+      "to": "GoToGoogleRedirect",
+      "type": "CALLS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "clickStar(n) calls goToGoogleRedirect(n) when n >= 4"
+    },
+    {
+      "from": "GoToGoogleRedirect",
+      "to": "GoogleMapsReviewTarget",
+      "type": "ROUTES_TO",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "goToGoogleRedirect() sets window.location.href = reviewClient.googleUrl"
+    },
+    {
+      "from": "SubmitFeedbackFn",
+      "to": "ApiSubmitFeedback",
+      "type": "CALLS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "submitFeedback() posts clientId, rating, and feedback to /api/feedback"
+    },
+    {
+      "from": "SubmitFeedbackFn",
+      "to": "FormSubmitRelay",
+      "type": "CALLS",
+      "confidence": 1.0,
+      "source_sha": "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+      "claim": "submitFeedback() dispatches alert email via formsubmit.co/ajax/{ownerEmail}"
+    },
+    {
+      "from": "ApiGetClients",
+      "to": "FirebaseRTDB",
+      "type": "READS_FROM",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Reads db.clients via readDB()"
+    },
+    {
+      "from": "ApiGetClientById",
+      "to": "FirebaseRTDB",
+      "type": "READS_FROM",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Finds client by id via readDB()"
+    },
+    {
+      "from": "ApiCreateClient",
+      "to": "FirebaseRTDB",
+      "type": "WRITES_TO",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Appends client and persists via writeDB()"
+    },
+    {
+      "from": "ApiUpdateClient",
+      "to": "FirebaseRTDB",
+      "type": "WRITES_TO",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Updates client and persists via writeDB()"
+    },
+    {
+      "from": "ApiDeleteClient",
+      "to": "FirebaseRTDB",
+      "type": "WRITES_TO",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Filters out deleted client and persists via writeDB()"
+    },
+    {
+      "from": "ApiSubmitFeedback",
+      "to": "FirebaseRTDB",
+      "type": "WRITES_TO",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Pushes private report to db.reports and persists via writeDB()"
+    },
+    {
+      "from": "ApiGetReports",
+      "to": "FirebaseRTDB",
+      "type": "READS_FROM",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Reads db.reports via readDB()"
+    },
+    {
+      "from": "ApiGetStats",
+      "to": "FirebaseRTDB",
+      "type": "READS_FROM",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Aggregates db.reports stats for a clientId"
+    },
+    {
+      "from": "ApiGetQR",
+      "to": "QRCodeLib",
+      "type": "DEPENDS_ON",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Calls QRCode.toDataURL() for BASE_URL/review/:clientId"
+    },
+    {
+      "from": "RouteReviewSPA",
+      "to": "FrontendSPA",
+      "type": "RENDERS",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Sends public/index.html for /review/:id"
+    },
+    {
+      "from": "RouteCatchAllSPA",
+      "to": "FrontendSPA",
+      "type": "RENDERS",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Sends public/index.html on catch-all route"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "DemoClientSeed",
+      "type": "WRITES_TO",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "init() seeds demo-001 and demo-002 when RTDB clients list is empty"
+    },
+    {
+      "from": "DemoClientSeed",
+      "to": "FirebaseRTDB",
+      "type": "WRITES_TO",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "Demo clients are persisted to RTDB via writeDB(initDB)"
+    },
+    {
+      "from": "FirebaseRTDBRules",
+      "to": "FirebaseRTDB",
+      "type": "CONFIGURES",
+      "confidence": 1.0,
+      "source_sha": "5d80d2d3412490b6de0ae0750e8633e9d536463fd980098304fdbb29c5690773",
+      "claim": "database.rules.json defines open .read/.write: true for RTDB"
+    },
+    {
+      "from": "FirestoreConfig",
+      "to": "TestFirestore",
+      "type": "CONFIGURES",
+      "confidence": 0.7,
+      "source_sha": "d1b64cefb6de01dc6666424d613e9c1700d3e48963556c002f9b9edcfdd81a5f",
+      "claim": "firebase.json configures Firestore rules/indexes, though test_fb.js targets separate project bustrack-d929f"
+    },
+    {
+      "from": "ExpressServer",
+      "to": "NodemailerSMTP",
+      "type": "CONTAINS",
+      "confidence": 1.0,
+      "source_sha": "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+      "claim": "server.js defines createTransporter, buildEmailHTML, and buildWelcomeEmailHTML"
+    },
+    {
+      "from": "NfcHardwareTouchpoint",
+      "to": "RouteReviewSPA",
+      "type": "LINKS_TO",
+      "confidence": 1.0,
+      "source_sha": "08aad51fdb1daca26168676d9ea63f37793e9bb6eb9af554675d65303848aa56",
+      "claim": "Physical NFC cards and QR standees open /review/:clientId"
+    },
+    {
+      "from": "QrManagerEcosystem",
+      "to": "UprankoApp",
+      "type": "INTEGRATES_WITH",
+      "confidence": 0.9,
+      "source_sha": "08aad51fdb1daca26168676d9ea63f37793e9bb6eb9af554675d65303848aa56",
+      "claim": "Companion QR Manager manages bulk dynamic QR codes alongside the Upranko portal"
+    },
+    {
+      "from": "WhatsappAiWorkflow",
+      "to": "UprankoApp",
+      "type": "INTEGRATES_WITH",
+      "confidence": 0.9,
+      "source_sha": "08aad51fdb1daca26168676d9ea63f37793e9bb6eb9af554675d65303848aa56",
+      "claim": "Companion n8n WhatsApp AI workflow handles UpRanko sales and onboarding inquiries"
+    }
+  ],
+  "contradictions": [
+    {
+      "a": "FirebaseRTDB",
+      "b": "TestFirestore",
+      "detected": "2026-12-04",
+      "sources": [
+        "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+        "a0dd987ffd026dc15a92382d54a8dcbe375f5aef9b72e214e58f8b731df7e0d3"
+      ],
+      "claims": [
+        "server.js and .firebaserc connect to Firebase Realtime Database project upranko-db-test123",
+        "test_fb.js connects to Cloud Firestore on a different Firebase project bustrack-d929f"
+      ]
+    },
+    {
+      "a": "FirebaseRTDB",
+      "b": "LocalJsonDB",
+      "detected": "2026-12-04",
+      "sources": [
+        "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712",
+        "33937dbab8e2c8225c4e3b8cc2c35a93545ed9fa1f2a3e9dd8349696b6125a73"
+      ],
+      "claims": [
+        "server.js persists clients and reports solely to Firebase RTDB (readDB/writeDB)",
+        "data/db.json holds a standalone local JSON snapshot while server.js still imports fs without reading or writing it"
+      ]
+    },
+    {
+      "a": "FormSubmitRelay",
+      "b": "NodemailerSMTP",
+      "detected": "2026-12-04",
+      "sources": [
+        "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26",
+        "3e41f9099ec42b9c67ac5580b6abb19d7d0386a664524a6301e65f5ce3e8b712"
+      ],
+      "claims": [
+        "public/index.html sends welcome and feedback emails directly from the browser via formsubmit.co/ajax",
+        "server.js defines Nodemailer createTransporter/buildEmailHTML and .env.example configures SMTP, neither of which is invoked"
+      ]
+    },
+    {
+      "a": "GoToGoogleRedirect",
+      "b": "RedirectCountdownUI",
+      "detected": "2026-12-04",
+      "sources": [
+        "f471d465dc4182e178239fa8f072871d5ae98489310b2f031ed326c29f79da26"
+      ],
+      "claims": [
+        "goToGoogleRedirect() hides #rv-countdown and redirects immediately",
+        "#rs-redirect DOM still renders <div class='redirect-counter' id='rv-countdown'>3</div>"
+      ]
+    }
+  ],
+  "audit_log": [
+    {
+      "timestamp": "2026-12-04T23:45:00+05:30",
+      "phase": "ingest-and-verify",
+      "sources_indexed": 21,
+      "entities_merged": 36,
+      "relationships_merged": 54,
+      "contradictions_detected": 4,
+      "notes": "Initial full-repo knowledge graph extraction with SHA256 source provenance and contradiction detection."
+    }
+  ]
+}
