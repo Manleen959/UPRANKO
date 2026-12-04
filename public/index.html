@@ -1293,8 +1293,7 @@
           <div class="star-hint" id="rv-hint" style="text-align:center;margin-bottom:12px"></div>
           <div class="divider"></div>
           <div class="rating-info">
-            <span class="highlight">4–5 stars</span> opens Google review instantly &nbsp;·&nbsp; <span
-              class="danger">1–3 stars</span> goes privately to the owner
+            Your feedback matters the most
           </div>
         </div>
 
@@ -1302,25 +1301,19 @@
         <div id="rs-block" class="rscreen">
           <div class="block-header">
             <div class="block-icon"><i class="ti ti-shield-lock"></i></div>
-            <div class="block-title">We're sorry to hear that</div>
-            <div class="block-sub">Please tell us what went wrong. Your feedback goes <strong>directly and
-                privately</strong> to the owner — it will <strong>never appear on Google</strong>.</div>
+            <div class="block-title">Rate and review</div>
+            <div class="block-sub">Your feedback helps this business improve.</div>
           </div>
           <div class="stars-badge" id="rv-block-stars"></div>
-          <div class="private-note">
-            <i class="ti ti-lock"></i>
-            <span>This is a <strong>private report</strong>. The business owner will receive it by email. Google will
-              never see it.</span>
-          </div>
           <textarea id="rv-feedback" rows="4"
-            placeholder="What happened? Please be as specific as you can — this helps the owner fix the issue."
+            placeholder="Share details of your own experience at this place"
             maxlength="600"
             style="width:100%;border:1.5px solid var(--border);border-radius:var(--radius-sm);padding:11px 14px;font-size:14px;font-family:inherit;color:var(--text1);background:var(--surface2);outline:none;transition:border 0.2s;resize:none"
             onfocus="this.style.borderColor='#F59E0B'" onblur="this.style.borderColor='var(--border)'"></textarea>
           <div class="char-row"><span class="char-cnt" id="rv-char">600 left</span></div>
           <div class="submit-wrap">
             <button class="btn btn-primary btn-block" id="rv-submit-btn" onclick="submitFeedback()">
-              <i class="ti ti-send"></i> Send Private Feedback
+              <i class="ti ti-send"></i> Post
             </button>
           </div>
           <button class="btn btn-outline btn-block" style="margin-top:8px" onclick="goToRating()">
@@ -1350,15 +1343,10 @@
         <div id="rs-sent" class="rscreen">
           <div style="text-align:center">
             <div class="success-icon amber"><i class="ti ti-shield-check"></i></div>
-            <div class="success-title">Feedback received privately</div>
+            <div class="success-title">Successful posting of your review</div>
             <div class="stars-badge" id="rv-sent-stars" style="justify-content:center;margin:8px 0 12px"></div>
-            <div class="success-sub">Your feedback has been sent directly to the business owner's email. It will never
-              be visible on Google or anywhere else publicly.</div>
-            <div class="info-box amber">
-              <i class="ti ti-lock"></i>
-              <span>This private report is encrypted and goes only to the owner. Google was never involved.</span>
-            </div>
-            <button class="btn btn-outline btn-block" onclick="goToRating()" style="margin-top:4px"><i
+            <div class="success-sub">Thank you, visit again.</div>
+            <button class="btn btn-outline btn-block" onclick="goToRating()" style="margin-top:12px"><i
                 class="ti ti-refresh"></i> Rate again</button>
           </div>
         </div>
@@ -1763,7 +1751,7 @@
         toast('Could not send feedback: ' + e.message, 'error');
       } finally {
         btn.disabled = false;
-        btn.innerHTML = '<i class="ti ti-send"></i> Send Private Feedback';
+        btn.innerHTML = '<i class="ti ti-send"></i> Post';
       }
     }
 
