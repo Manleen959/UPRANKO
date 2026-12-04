@@ -2,9 +2,12 @@
 
 Interactive property-graph representation of the **UpRanko** codebase, configurations, external integrations, demo assets, and architectural contradictions — built with strict **SHA256 source provenance**, **threshold-gated promotion** (`2+` independent sources), and **zero-overwrite contradiction tracking**.
 
+- **Visual Vector Graph:** [knowledge-graph.svg](knowledge-graph.svg)
 - **Canonical Graph JSON:** [knowledge-graph.json](knowledge-graph.json)
 - **Neo4j Cypher Schema & Import:** [graph.cypher](graph.cypher)
-- **Automated Gate Verifier:** [verify_graph.js](verify_graph.js)
+- **SVG Generator & Gate Verifier:** [generate_svg.js](generate_svg.js) · [verify_graph.js](verify_graph.js)
+
+![UpRanko Repository Knowledge Graph](knowledge-graph.svg)
 
 ---
 
@@ -22,29 +25,29 @@ Interactive property-graph representation of the **UpRanko** codebase, configura
 
 ---
 
-## 🕸️ Repository Knowledge Graph
+## 🕸️ Interactive Mermaid Topology View
 
 ```mermaid
 flowchart LR
-    subgraph Touchpoints["Physical & Ecosystem Touchpoints"]
-        NFC["NfcHardwareTouchpoint<br/>(NFC Card & QR Standee)"]
-        QRM["QrManagerEcosystem<br/>(upRanko QR Manager)"]
-        WA["WhatsappAiWorkflow<br/>(n8n WhatsApp AI)"]
+    subgraph Touchpoints["Physical and Ecosystem Touchpoints"]
+        NFC["NfcHardwareTouchpoint"]
+        QRM["QrManagerEcosystem"]
+        WA["WhatsappAiWorkflow"]
     end
 
     subgraph Frontend["SPA Frontend (public/index.html)"]
         SPA["FrontendSPA"]
-        RTR["route()"]
+        RTR["RouterRouteFn"]
         ADMIN["AdminPortalUI"]
         REV["ReviewFilterUI"]
-        STAR["clickStar(n)"]
-        GOOG["goToGoogleRedirect(n) ⚡"]
-        CDWN["#rv-countdown ⚡"]
-        FBK["submitFeedback()"]
-        ADD["submitAddClient()"]
+        STAR["ClickStarFn"]
+        GOOG["GoToGoogleRedirect"]
+        CDWN["RedirectCountdownUI"]
+        FBK["SubmitFeedbackFn"]
+        ADD["SubmitAddClientFn"]
     end
 
-    subgraph Backend["Express Server (server.js) & Vercel"]
+    subgraph Backend["Express Server (server.js)"]
         EXP["ExpressServer"]
         VRC["VercelServerless"]
         R_CLI["GET /api/clients"]
@@ -56,15 +59,15 @@ flowchart LR
         R_QR["GET /api/qr/:clientId"]
         R_REV["GET /review/:id"]
         SEED["DemoClientSeed"]
-        SMTP["NodemailerSMTP ⚡"]
+        SMTP["NodemailerSMTP"]
     end
 
-    subgraph Storage["DataStores & External Services"]
-        RTDB["FirebaseRTDB ⚡<br/>(upranko-db-test123)"]
+    subgraph Storage["DataStores and External Targets"]
+        RTDB["FirebaseRTDB"]
         RULES["FirebaseRTDBRules"]
-        TFB["TestFirestore ⚡<br/>(bustrack-d929f)"]
-        JSON["LocalJsonDB ⚡<br/>(data/db.json)"]
-        FSUB["FormSubmitRelay ⚡<br/>(formsubmit.co)"]
+        TFB["TestFirestore"]
+        JSON["LocalJsonDB"]
+        FSUB["FormSubmitRelay"]
         QRLIB["QRCodeLib"]
         GMAP["GoogleMapsReviewTarget"]
     end
@@ -72,7 +75,6 @@ flowchart LR
     NFC -->|LINKS_TO| R_REV
     QRM -->|INTEGRATES_WITH| EXP
     WA -->|INTEGRATES_WITH| EXP
-
     VRC -->|HOSTED_ON| EXP
     R_REV -->|RENDERS| SPA
     SPA -->|CONTAINS| RTR
@@ -91,7 +93,7 @@ flowchart LR
     REV -->|CONTAINS| STAR
     REV -->|CONTAINS| FBK
     REV -->|CONTAINS| CDWN
-    STAR -->|"n >= 4"| GOOG
+    STAR -->|"4 to 5 stars"| GOOG
     GOOG -->|ROUTES_TO| GMAP
     FBK -->|CALLS| R_FB
     FBK -->|CALLS| FSUB
@@ -154,11 +156,13 @@ Instead of silently discarding unused or conflicting implementations, the graph 
 
 ---
 
-## 🧪 Verify & Query Locally
-
-Run all 6 integrity gates (SHA256 drift, zero dangling references, 100% `DERIVED_FROM` provenance, `needs_review` threshold check, `contested` consistency, and connectivity):
+## 🧪 Verify, Regenerate & Query Locally
 
 ```bash
+# Regenerate visual SVG directly from knowledge-graph.json
+node docs/graph/generate_svg.js
+
+# Verify SHA256 hashes, provenance completeness, and graph health gates
 node docs/graph/verify_graph.js
 ```
 

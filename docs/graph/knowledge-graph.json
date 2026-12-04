@@ -136,7 +136,7 @@
       "title": "Repository Documentation & Interactive Showcase",
       "type": "doc",
       "date": "2026-12-04",
-      "sha256": "08aad51fdb1daca26168676d9ea63f37793e9bb6eb9af554675d65303848aa56"
+      "sha256": "d7721785ac4857a50b03635fde42fe446e7799ada6c07ecb2b97b69cfa4990b2"
     },
     {
       "raw_path": "docs/images/nfc-card.jpg",
@@ -663,7 +663,7 @@
       "to": "LocalJsonDB",
       "type": "CONTAINS",
       "confidence": 1.0,
-      "source_sha": "08aad51fdb1daca26168676d9ea63f37793e9bb6eb9af554675d65303848aa56",
+      "source_sha": "d7721785ac4857a50b03635fde42fe446e7799ada6c07ecb2b97b69cfa4990b2",
       "claim": "Repository contains data/db.json as a legacy sample local JSON snapshot"
     },
     {
@@ -1071,7 +1071,7 @@
       "to": "RouteReviewSPA",
       "type": "LINKS_TO",
       "confidence": 1.0,
-      "source_sha": "08aad51fdb1daca26168676d9ea63f37793e9bb6eb9af554675d65303848aa56",
+      "source_sha": "d7721785ac4857a50b03635fde42fe446e7799ada6c07ecb2b97b69cfa4990b2",
       "claim": "Physical NFC cards and QR standees open /review/:clientId"
     },
     {
@@ -1079,7 +1079,7 @@
       "to": "UprankoApp",
       "type": "INTEGRATES_WITH",
       "confidence": 0.9,
-      "source_sha": "08aad51fdb1daca26168676d9ea63f37793e9bb6eb9af554675d65303848aa56",
+      "source_sha": "d7721785ac4857a50b03635fde42fe446e7799ada6c07ecb2b97b69cfa4990b2",
       "claim": "Companion QR Manager manages bulk dynamic QR codes alongside the Upranko portal"
     },
     {
@@ -1087,7 +1087,7 @@
       "to": "UprankoApp",
       "type": "INTEGRATES_WITH",
       "confidence": 0.9,
-      "source_sha": "08aad51fdb1daca26168676d9ea63f37793e9bb6eb9af554675d65303848aa56",
+      "source_sha": "d7721785ac4857a50b03635fde42fe446e7799ada6c07ecb2b97b69cfa4990b2",
       "claim": "Companion n8n WhatsApp AI workflow handles UpRanko sales and onboarding inquiries"
     }
   ],
@@ -1153,6 +1153,15 @@
       "relationships_merged": 54,
       "contradictions_detected": 4,
       "notes": "Initial full-repo knowledge graph extraction with SHA256 source provenance and contradiction detection."
+    },
+    {
+      "timestamp": "2026-12-04T23:52:00+05:30",
+      "phase": "visual-sync-and-verify",
+      "sources_indexed": 21,
+      "entities_merged": 36,
+      "relationships_merged": 54,
+      "contradictions_detected": 4,
+      "notes": "Generated knowledge-graph.svg, embedded visual graph in root README.md and docs/graph/README.md, and synced README.md SHA256."
     }
   ]
 }

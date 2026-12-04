@@ -59,11 +59,16 @@ for (const ent of kg.entities) {
   assert.strictEqual(ent.contested, contestedIds.has(ent.entity_id), `contested flag mismatch on ${ent.entity_id}`);
 }
 
-// Gate 6: Audit log present and structural edge connectivity check
+// Gate 6: Audit log present, structural edge connectivity, and SVG visual sync
 assert(Array.isArray(kg.audit_log) && kg.audit_log.length >= 1, 'Missing audit_log entry');
 const connected = new Set();
 for (const rel of kg.relationships) { connected.add(rel.from); connected.add(rel.to); }
 for (const ent of kg.entities) assert(connected.has(ent.entity_id), `Isolated entity without RELATES edge: ${ent.entity_id}`);
+
+const svgPath = path.join(__dirname, 'knowledge-graph.svg');
+assert(fs.existsSync(svgPath), 'Missing visual graph docs/graph/knowledge-graph.svg');
+const svgText = fs.readFileSync(svgPath, 'utf8');
+for (const ent of kg.entities) assert(svgText.includes(ent.entity_id), `Entity missing from SVG: ${ent.entity_id}`);
 
 const needsReviewCount = kg.entities.filter(e => e.needs_review).length;
 console.log(JSON.stringify({
@@ -78,3 +83,4 @@ console.log(JSON.stringify({
   dangling_refs: 0,
   provenance_completeness: '100%'
 }, null, 2));
+

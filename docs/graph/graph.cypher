@@ -81,3 +81,4 @@ SET a.contested = true, b.contested = true;
 // C. Single-source entities awaiting corroboration:
 // MATCH (e:Entity {needs_review: true})
 // RETURN e.entity_id, e.type, e.source_count;
+

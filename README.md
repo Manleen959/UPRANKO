@@ -14,7 +14,7 @@ UpRanko is an end-to-end local reputation and smart review management platform c
 
 Built with **Node.js**, **Express**, **Firebase Realtime Database**, **QRCode**, **FormSubmit** browser-relay alerts, and **Vercel** serverless functions (`@vercel/node`).
 
-> **Quick Jump:** [✨ Key Highlights](#-key-highlights) · [📸 Demo Showcase](#-demo-showcase) · [🧭 How Smart Filtering Works](#-how-smart-filtering-works) · [🔧 Admin Features](#-admin-portal-features) · [🔌 API Reference](#-api-reference) · [🚀 Quick Start](#-quick-start) · [🧠 Knowledge Graph](docs/graph/README.md)
+> **Quick Jump:** [✨ Key Highlights](#-key-highlights) · [📸 Demo Showcase](#-demo-showcase) · [🧠 Knowledge Graph](#-repository-knowledge-graph) · [🧭 How Smart Filtering Works](#-how-smart-filtering-works) · [🔧 Admin Features](#-admin-portal-features) · [🔌 API Reference](#-api-reference) · [🚀 Quick Start](#-quick-start)
 
 ---
 
@@ -121,6 +121,15 @@ Built with **Node.js**, **Express**, **Firebase Realtime Database**, **QRCode**,
     </td>
   </tr>
 </table>
+
+---
+
+## 🧠 Repository Knowledge Graph
+
+[![UpRanko Repository Knowledge Graph](docs/graph/knowledge-graph.svg)](docs/graph/README.md)
+
+> **Verified Graph Stats (`node docs/graph/verify_graph.js`):** `21` SHA256-tracked Sources · `36` Entities (`31` corroborated across `2+` sources, `5` single-source `needs_review`) · `54` Typed Relationships · `4` Contested Contradictions (`CONTRADICTS`) · `0` SHA256 Drift  
+> Explore the full interactive graph breakdown, Neo4j loader, and contradiction report in **[docs/graph/README.md](docs/graph/README.md)** · **[knowledge-graph.json](docs/graph/knowledge-graph.json)** · **[graph.cypher](docs/graph/graph.cypher)**.
 
 ---
 
